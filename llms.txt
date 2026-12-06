@@ -1,0 +1,23 @@
+# stickman-history-video-skill
+
+> An agent skill (Claude Code plugin, skills CLI, or paste SKILL.md into any chat assistant) that writes stickman history video scripts for YouTube Shorts, TikTok and Instagram Reels, with a scene plan, a sourced claims list and a zero-dependency Node script checker. CC BY 4.0, by ViewGum.
+
+- A stickman history video tells a true story with stick figures acting it out on a plain background, with simple props, labels, maps and dates.
+- Stories that work: something physical happens (build, carry, march, wait, trade, refuse); no more than two sides; it doesn't depend on what anyone looked like; stick figures won't make it seem like a joke; it can all be checked in one good source.
+- At about 160 words a minute: 30 seconds holds about 80 words, 45 seconds about 120, 60 seconds about 160.
+- Five beats: the hook (the strangest true fact), the setup (place and date), the problem, the turn, the result. One action a line.
+- On screen: one date at a time as it is said; label only the place the line names; one color per side; a short row of figures with the real number for a crowd; years passing by changing one thing in a still view.
+- Never invent quotes, thoughts or dialogue; list every name, date and number with the sentence of the source it came from.
+
+## Files
+- [SKILL.md](https://github.com/viewgum/stickman-history-video-skill/blob/main/skills/stickman-history-video/SKILL.md): the method
+- [template.md](https://github.com/viewgum/stickman-history-video-skill/blob/main/skills/stickman-history-video/template.md): the five beats, the screen and a chat prompt
+- [check.mjs](https://github.com/viewgum/stickman-history-video-skill/blob/main/skills/stickman-history-video/check.mjs): the script checker
+- [examples](https://github.com/viewgum/stickman-history-video-skill/tree/main/examples): the Pig War of 1859 and the Cape Hatteras Lighthouse move of 1999
+
+## Sources
+- [How to make stickman history videos](https://viewgum.com/guides/how-to-make-stickman-history-videos)
+- [How to make stickman videos](https://viewgum.com/guides/how-to-make-stickman-videos)
+- [How to make history shorts](https://viewgum.com/guides/how-to-make-history-shorts)
+- [National Park Service: The Pig War](https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm)
+- [National Park Service: Moving the Lighthouse](https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)

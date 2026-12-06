@@ -1,0 +1,14 @@
+{
+  "name": "stickman-history-video-skill",
+  "private": true,
+  "type": "module",
+  "description": "An agent skill that writes stickman history video scripts with a scene plan and a sourced claims list, with a zero-dependency script checker.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node skills/stickman-history-video/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

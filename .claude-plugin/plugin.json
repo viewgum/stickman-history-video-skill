@@ -1,0 +1,14 @@
+{
+  "name": "stickman-history-video-skill",
+  "description": "Writes stickman history video scripts for vertical shorts: tests the story, lists every name, date and number with its source sentence, writes one action a line with a scene plan, and checks it with a script checker.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "homepage": "https://github.com/viewgum/stickman-history-video-skill",
+  "repository": "https://github.com/viewgum/stickman-history-video-skill",
+  "license": "CC-BY-4.0",
+  "keywords": ["stickman", "stickman-history", "history", "storytelling", "script", "animation", "short-form-video", "youtube-shorts", "tiktok", "instagram-reels"]
+}

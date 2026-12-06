@@ -1,0 +1,18 @@
+{
+  "name": "viewgum-stickman-history",
+  "owner": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "description": "ViewGum's stickman history video skill.",
+  "plugins": [
+    {
+      "name": "stickman-history-video-skill",
+      "source": "./",
+      "description": "Writes stickman history video scripts for vertical shorts: tests the story, lists every name, date and number with its source sentence, writes one action a line with a scene plan, and checks it with a script checker.",
+      "homepage": "https://github.com/viewgum/stickman-history-video-skill",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
